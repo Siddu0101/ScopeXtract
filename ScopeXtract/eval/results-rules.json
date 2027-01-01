@@ -1,0 +1,482 @@
+{
+  "ranAt": "2026-12-31T16:25:53.740Z",
+  "mode": "rules",
+  "summary": {
+    "totalCases": 32,
+    "projectTypeAccuracy": 0.875,
+    "exclusions": {
+      "precision": 1,
+      "recall": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 21
+    },
+    "maybes": {
+      "precision": 1,
+      "recall": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 10
+    },
+    "conflicts": {
+      "precision": 1,
+      "recall": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7
+    },
+    "quoteAccuracy": 1
+  },
+  "perRequest": [
+    {
+      "id": "test-clear-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-02",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-03",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-04",
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-02",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-03",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-04",
+      "projectTypeExpected": "design",
+      "projectTypeGot": "website",
+      "typeOk": false,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-02",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-03",
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-04",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "online payment gateway",
+        "user accounts"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-02",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "cash on delivery",
+        "wishlist feature"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-03",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "social comments",
+        "offline downloads"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-04",
+      "projectTypeExpected": "design",
+      "projectTypeGot": "website",
+      "typeOk": false,
+      "exclusionsExpected": [
+        "website design",
+        "signage mockups"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-maybe-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "mortgage calculator"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-maybe-02",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "wearable sync",
+        "diet tracker"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-maybe-03",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "gift wrapping options",
+        "wholesale pricing"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-maybe-04",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "sponsor logos page"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-conflict-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "fee payments",
+        "live video classes"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments",
+        "features"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-conflict-02",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "login",
+        "reviews"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "accounts",
+        "features"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-conflict-03",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "website",
+      "typeOk": false,
+      "exclusionsExpected": [
+        "live chat"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "features"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-conflict-04",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "payments"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-mixed-01",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "blog"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "savings calculator"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-mixed-02",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "website",
+      "typeOk": false,
+      "exclusionsExpected": [
+        "international shipping"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "vet Q&A section"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-01",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "Cash on delivery"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-02",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "Online payment"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "Reviews section"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-03",
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "Tracking feature"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-04",
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "typeOk": true,
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-05",
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "payment gateway"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-06",
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "typeOk": true,
+      "exclusionsExpected": [
+        "Instagram posts"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "Packaging"
+      ],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    }
+  ]
+}

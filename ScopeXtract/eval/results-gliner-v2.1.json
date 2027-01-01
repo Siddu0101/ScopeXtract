@@ -1,0 +1,792 @@
+{
+  "ranAt": "2026-12-31T16:49:13.777Z",
+  "mode": "gliner",
+  "summary": {
+    "totalCases": 32,
+    "reachableCases": 32,
+    "totalSpans": 56,
+    "labelCounts": {
+      "platform": 32,
+      "budget": 7,
+      "deadline": 3,
+      "feature": 13,
+      "exclusion": 1
+    },
+    "exclusions": {
+      "precision": 1,
+      "recall": 0.0476,
+      "tp": 1,
+      "fp": 0,
+      "fn": 20
+    },
+    "maybes": {
+      "precision": 1,
+      "recall": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 10
+    },
+    "sourceQuoteAccuracy": 1
+  },
+  "perRequest": [
+    {
+      "id": "test-clear-01",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 100,
+          "end": 106,
+          "text": "Vercel",
+          "label": "platform",
+          "score": 0.923068642616272
+        },
+        {
+          "start": 135,
+          "end": 141,
+          "text": "Budget",
+          "label": "budget",
+          "score": 0.8278283476829529
+        },
+        {
+          "start": 145,
+          "end": 155,
+          "text": "Rs. 65,000",
+          "label": "budget",
+          "score": 0.6707521080970764
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-clear-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 62,
+          "end": 70,
+          "text": "Razorpay",
+          "label": "platform",
+          "score": 0.9171698689460754
+        },
+        {
+          "start": 85,
+          "end": 94,
+          "text": "Delhivery",
+          "label": "platform",
+          "score": 0.897610604763031
+        },
+        {
+          "start": 127,
+          "end": 140,
+          "text": "20 March 2027",
+          "label": "deadline",
+          "score": 0.8567683100700378
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-clear-03",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 41,
+          "end": 48,
+          "text": "Android",
+          "label": "platform",
+          "score": 0.9017500281333923
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "text": "iOS",
+          "label": "platform",
+          "score": 0.9214115142822266
+        },
+        {
+          "start": 81,
+          "end": 95,
+          "text": "class schedule",
+          "label": "feature",
+          "score": 0.4218010902404785
+        },
+        {
+          "start": 110,
+          "end": 129,
+          "text": "attendance tracking",
+          "label": "feature",
+          "score": 0.4595257639884949
+        },
+        {
+          "start": 131,
+          "end": 137,
+          "text": "Budget",
+          "label": "budget",
+          "score": 0.5893694758415222
+        },
+        {
+          "start": 138,
+          "end": 150,
+          "text": "Rs. 1,20,000",
+          "label": "budget",
+          "score": 0.748790979385376
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-clear-04",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 152,
+          "end": 159,
+          "text": "3 weeks",
+          "label": "deadline",
+          "score": 0.8466612696647644
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-vague-01",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-vague-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 11,
+          "end": 22,
+          "text": "online shop",
+          "label": "platform",
+          "score": 0.5283640027046204
+        },
+        {
+          "start": 39,
+          "end": 44,
+          "text": "Apple",
+          "label": "platform",
+          "score": 0.7882885336875916
+        },
+        {
+          "start": 65,
+          "end": 82,
+          "text": "Reasonable budget",
+          "label": "budget",
+          "score": 0.9349092841148376
+        },
+        {
+          "start": 84,
+          "end": 95,
+          "text": "launch soon",
+          "label": "deadline",
+          "score": 0.7862812280654907
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-vague-03",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-vague-04",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-missing-01",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-missing-02",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-missing-03",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-missing-04",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 8,
+          "end": 23,
+          "text": "e-commerce site",
+          "label": "platform",
+          "score": 0.6228790283203125
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-excl-01",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 8,
+          "end": 29,
+          "text": "cloud kitchen website",
+          "label": "platform",
+          "score": 0.425595760345459
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "text": "WhatsApp",
+          "label": "platform",
+          "score": 0.6946356892585754
+        },
+        {
+          "start": 117,
+          "end": 139,
+          "text": "online payment gateway",
+          "label": "platform",
+          "score": 0.46525928378105164
+        }
+      ],
+      "exclusionsExpected": [
+        "online payment gateway",
+        "user accounts"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-excl-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 34,
+          "end": 46,
+          "text": "size filters",
+          "label": "feature",
+          "score": 0.6571067571640015
+        },
+        {
+          "start": 51,
+          "end": 54,
+          "text": "UPI",
+          "label": "platform",
+          "score": 0.6061334013938904
+        },
+        {
+          "start": 98,
+          "end": 114,
+          "text": "wishlist feature",
+          "label": "feature",
+          "score": 0.5283125638961792
+        }
+      ],
+      "exclusionsExpected": [
+        "cash on delivery",
+        "wishlist feature"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-excl-03",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 10,
+          "end": 13,
+          "text": "iOS",
+          "label": "platform",
+          "score": 0.524648904800415
+        },
+        {
+          "start": 24,
+          "end": 39,
+          "text": "podcast network",
+          "label": "platform",
+          "score": 0.6939846873283386
+        },
+        {
+          "start": 45,
+          "end": 60,
+          "text": "audio streaming",
+          "label": "feature",
+          "score": 0.49228861927986145
+        },
+        {
+          "start": 65,
+          "end": 74,
+          "text": "playlists",
+          "label": "feature",
+          "score": 0.5120136737823486
+        }
+      ],
+      "exclusionsExpected": [
+        "social comments",
+        "offline downloads"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-excl-04",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [
+        "website design",
+        "signage mockups"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-maybe-01",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 8,
+          "end": 27,
+          "text": "real estate website",
+          "label": "platform",
+          "score": 0.5610150098800659
+        },
+        {
+          "start": 83,
+          "end": 102,
+          "text": "mortgage calculator",
+          "label": "platform",
+          "score": 0.43579384684562683
+        },
+        {
+          "start": 112,
+          "end": 125,
+          "text": "budget allows",
+          "label": "budget",
+          "score": 0.4646376073360443
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "mortgage calculator"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-maybe-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 7,
+          "end": 26,
+          "text": "fitness trainer app",
+          "label": "platform",
+          "score": 0.4532112181186676
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "wearable sync",
+        "diet tracker"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-maybe-03",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 0,
+          "end": 12,
+          "text": "Online store",
+          "label": "platform",
+          "score": 0.62461256980896
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "text": "Razorpay",
+          "label": "platform",
+          "score": 0.8524917364120483
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "gift wrapping options",
+        "wholesale pricing"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-maybe-04",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "sponsor logos page"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-conflict-01",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 10,
+          "end": 32,
+          "text": "coding bootcamp portal",
+          "label": "platform",
+          "score": 0.6965298056602478
+        },
+        {
+          "start": 61,
+          "end": 69,
+          "text": "Razorpay",
+          "label": "platform",
+          "score": 0.7988763451576233
+        },
+        {
+          "start": 161,
+          "end": 171,
+          "text": "Zoom links",
+          "label": "platform",
+          "score": 0.41242408752441406
+        }
+      ],
+      "exclusionsExpected": [
+        "fee payments",
+        "live video classes"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-conflict-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 8,
+          "end": 25,
+          "text": "bookstore website",
+          "label": "platform",
+          "score": 0.5927600264549255
+        },
+        {
+          "start": 31,
+          "end": 45,
+          "text": "customer login",
+          "label": "feature",
+          "score": 0.5396057963371277
+        },
+        {
+          "start": 50,
+          "end": 62,
+          "text": "user reviews",
+          "label": "feature",
+          "score": 0.4471895098686218
+        },
+        {
+          "start": 83,
+          "end": 91,
+          "text": "no login",
+          "label": "feature",
+          "score": 0.4602527916431427
+        }
+      ],
+      "exclusionsExpected": [
+        "login",
+        "reviews"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-conflict-03",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 64,
+          "end": 73,
+          "text": "live chat",
+          "label": "feature",
+          "score": 0.7734221816062927
+        },
+        {
+          "start": 92,
+          "end": 101,
+          "text": "live chat",
+          "label": "feature",
+          "score": 0.6758553385734558
+        },
+        {
+          "start": 115,
+          "end": 123,
+          "text": "WhatsApp",
+          "label": "platform",
+          "score": 0.8223746418952942
+        }
+      ],
+      "exclusionsExpected": [
+        "live chat"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-conflict-04",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 9,
+          "end": 19,
+          "text": "clinic app",
+          "label": "platform",
+          "score": 0.4334883987903595
+        },
+        {
+          "start": 25,
+          "end": 44,
+          "text": "appointment booking",
+          "label": "feature",
+          "score": 0.5128893256187439
+        },
+        {
+          "start": 49,
+          "end": 55,
+          "text": "Stripe",
+          "label": "platform",
+          "score": 0.9404966831207275
+        }
+      ],
+      "exclusionsExpected": [
+        "payments"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-mixed-01",
+      "reachable": true,
+      "spans": [],
+      "exclusionsExpected": [
+        "blog"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "savings calculator"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-mixed-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 64,
+          "end": 101,
+          "text": "Do not include international shipping",
+          "label": "exclusion",
+          "score": 0.4256909191608429
+        }
+      ],
+      "exclusionsExpected": [
+        "international shipping"
+      ],
+      "exclusionsGot": [
+        "Do not include international shipping"
+      ],
+      "maybesExpected": [
+        "vet Q&A section"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-01",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 75,
+          "end": 78,
+          "text": "UPI",
+          "label": "platform",
+          "score": 0.6360097527503967
+        }
+      ],
+      "exclusionsExpected": [
+        "Cash on delivery"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-02",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 22,
+          "end": 29,
+          "text": "website",
+          "label": "platform",
+          "score": 0.5398622751235962
+        }
+      ],
+      "exclusionsExpected": [
+        "Online payment"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "Reviews section"
+      ],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-03",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 88,
+          "end": 104,
+          "text": "Tracking feature",
+          "label": "feature",
+          "score": 0.7273108959197998
+        }
+      ],
+      "exclusionsExpected": [
+        "Tracking feature"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-04",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 87,
+          "end": 93,
+          "text": "budget",
+          "label": "budget",
+          "score": 0.6167589426040649
+        }
+      ],
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-05",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 34,
+          "end": 42,
+          "text": "WhatsApp",
+          "label": "platform",
+          "score": 0.9857908487319946
+        },
+        {
+          "start": 109,
+          "end": 117,
+          "text": "WhatsApp",
+          "label": "platform",
+          "score": 0.9867423176765442
+        }
+      ],
+      "exclusionsExpected": [
+        "payment gateway"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": []
+    },
+    {
+      "id": "test-hinglish-06",
+      "reachable": true,
+      "spans": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "Cafe",
+          "label": "platform",
+          "score": 0.5327022075653076
+        },
+        {
+          "start": 76,
+          "end": 85,
+          "text": "Instagram",
+          "label": "platform",
+          "score": 0.9418635368347168
+        }
+      ],
+      "exclusionsExpected": [
+        "Instagram posts"
+      ],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "Packaging"
+      ],
+      "maybesGot": []
+    }
+  ]
+}

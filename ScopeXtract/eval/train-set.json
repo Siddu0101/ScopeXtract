@@ -1,0 +1,4624 @@
+[
+  {
+    "id": "train-clear-001",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a responsive website for our dental clinic with appointment booking and doctor profiles. Budget is $1,500 and we need it within 15 days.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 56,
+        "end": 95,
+        "text": "appointment booking and doctor profiles",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 129,
+        "end": 143,
+        "text": "within 15 days",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-002",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a online store for our handloom saree store with UPI checkout and size filters. Budget is $800 and we need it before Diwali.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 118,
+        "end": 131,
+        "text": "before Diwali",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-003",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Android app for our tiffin delivery service with meal calendar and live order status. Budget is $800 and we need it by next month.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 94,
+        "text": "meal calendar and live order status",
+        "label": "feature"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 126,
+        "end": 139,
+        "text": "by next month",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-004",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a brand identity for our skincare brand with minimal logo and Instagram templates. Budget is under ₹50k and we need it by next month.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 53,
+        "end": 89,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 127,
+        "end": 140,
+        "text": "by next month",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-005",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Next.js website for our coaching institute with course catalog and batch timings. Budget is ₹25,000 and we need it in 3 weeks.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 58,
+        "end": 90,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-006",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Shopify store for our handmade jewelry brand with lookbook gallery and Razorpay. Budget is under ₹50k and we need it in 3 weeks.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 60,
+        "end": 89,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-007",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Flutter app for our habit tracker with daily streaks and push reminders. Budget is under ₹50k and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 49,
+        "end": 81,
+        "text": "daily streaks and push reminders",
+        "label": "feature"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 119,
+        "end": 129,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-008",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a brand identity for our coffee roastery with logo, packaging labels, and brand guide. Budget is $1,500 and we need it by next month.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 93,
+        "text": "logo, packaging labels, and brand guide",
+        "label": "feature"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 127,
+        "end": 140,
+        "text": "by next month",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-009",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Next.js website for our yoga studio with class schedule and trainer bios. Budget is ₹1.2 lakh and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 82,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 119,
+        "end": 129,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-010",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Shopify store for our organic spice shop with cart, coupons, and order tracking. Budget is $1,500 and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 56,
+        "end": 89,
+        "text": "cart, coupons, and order tracking",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-011",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a iOS and Android mobile app for our expense splitter with group balances and UPI settle-up. Budget is ₹40,000 and we need it before Diwali.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 36,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 67,
+        "end": 99,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 134,
+        "end": 147,
+        "text": "before Diwali",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-012",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a brand identity for our skincare brand with minimal logo and Instagram templates. Budget is ₹40,000 and we need it in 3 weeks.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 53,
+        "end": 89,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-013",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Next.js website for our coaching institute with course catalog and batch timings. Budget is ₹40,000 and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 58,
+        "end": 90,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-014",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a e-commerce website for our sneaker boutique with product variants and wishlist. Budget is ₹40,000 and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 88,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 107,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-015",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Flutter app for our local electrician booking with slot booking and technician ratings. Budget is ₹40,000 and we need it by next month.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 61,
+        "end": 96,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 108,
+        "end": 115,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 131,
+        "end": 144,
+        "text": "by next month",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-016",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Figma design system for our fintech startup with UI kit, color palette, and pitch deck. Budget is under ₹50k and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 96,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-017",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a mobile-friendly site for our yoga studio with class schedule and trainer bios. Budget is $800 and we need it within 15 days.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 30,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 56,
+        "end": 87,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      },
+      {
+        "start": 99,
+        "end": 103,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 119,
+        "end": 133,
+        "text": "within 15 days",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-018",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a Shopify store for our handmade jewelry brand with lookbook gallery and Razorpay. Budget is under ₹50k and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 60,
+        "end": 89,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-019",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a mobile app for our tiffin delivery service with meal calendar and live order status. Budget is ₹25,000 and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 58,
+        "end": 93,
+        "text": "meal calendar and live order status",
+        "label": "feature"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-clear-020",
+    "slice": "clear",
+    "language": "en",
+    "request": "We need a visual branding for our coffee roastery with logo, packaging labels, and brand guide. Budget is under ₹50k and we need it in 6 weeks.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 55,
+        "end": 94,
+        "text": "logo, packaging labels, and brand guide",
+        "label": "feature"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-021",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a clean, ASAP Next.js website for a bakery with custom cakes and daily menu. Need it clean and easy to use.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "clean"
+      ]
+    },
+    "spans": [
+      {
+        "start": 26,
+        "end": 41,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 60,
+        "end": 87,
+        "text": "custom cakes and daily menu",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-022",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a clean, scalable e-commerce website for a handloom saree store with UPI checkout and size filters. Need it clean and easy to use.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "clean",
+        "scalable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 30,
+        "end": 48,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 81,
+        "end": 110,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-023",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a user-friendly, fast iOS and Android mobile app for a campus notes sharing with PDF uploads and subject search. Need it user-friendly and easy to use.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "fast",
+        "user-friendly"
+      ]
+    },
+    "spans": [
+      {
+        "start": 34,
+        "end": 60,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 93,
+        "end": 123,
+        "text": "PDF uploads and subject search",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-024",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a affordable, scalable Figma design system for a indie podcast with cover art, typography, and social banners. Need it affordable and easy to use.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "scalable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 35,
+        "end": 54,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 80,
+        "end": 121,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-025",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a clean, user-friendly mobile-friendly site for a law firm with practice areas and consultation booking. Need it clean and easy to use.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "clean",
+        "user-friendly"
+      ]
+    },
+    "spans": [
+      {
+        "start": 35,
+        "end": 55,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 76,
+        "end": 115,
+        "text": "practice areas and consultation booking",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-026",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a affordable, fast online store for a sneaker boutique with product variants and wishlist. Need it affordable and easy to use.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "fast"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 43,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 72,
+        "end": 101,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-027",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a modern, simple Android app for a habit tracker with daily streaks and push reminders. Need it modern and easy to use.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "modern",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 29,
+        "end": 40,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 66,
+        "end": 98,
+        "text": "daily streaks and push reminders",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-028",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a affordable, fast visual branding for a fintech startup with UI kit, color palette, and pitch deck. Need it affordable and easy to use.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "fast"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 46,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 74,
+        "end": 111,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-029",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a simple, clean web portal for a catering service with event menus and quote request. Need it simple and easy to use.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "clean",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 28,
+        "end": 38,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 67,
+        "end": 96,
+        "text": "event menus and quote request",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-030",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a simple, affordable web storefront for a electronics accessories shop with GST invoicing and bulk pricing. Need it simple and easy to use.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 33,
+        "end": 47,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 88,
+        "end": 118,
+        "text": "GST invoicing and bulk pricing",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-031",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a scalable, simple Android app for a expense splitter with group balances and UPI settle-up. Need it scalable and easy to use.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "scalable",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 42,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 71,
+        "end": 103,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-032",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a ASAP, affordable Figma design system for a fintech startup with UI kit, color palette, and pitch deck. Need it ASAP and easy to use.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "affordable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 50,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 78,
+        "end": 115,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-033",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a user-friendly, simple web portal for a catering service with event menus and quote request. Need it user-friendly and easy to use.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "simple",
+        "user-friendly"
+      ]
+    },
+    "spans": [
+      {
+        "start": 36,
+        "end": 46,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 75,
+        "end": 104,
+        "text": "event menus and quote request",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-034",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a ASAP, affordable online store for a electronics accessories shop with GST invoicing and bulk pricing. Need it ASAP and easy to use.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "affordable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 43,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 84,
+        "end": 114,
+        "text": "GST invoicing and bulk pricing",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-035",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a simple, modern mobile app for a tiffin delivery service with meal calendar and live order status. Need it simple and easy to use.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "modern",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 29,
+        "end": 39,
+        "text": "mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 75,
+        "end": 110,
+        "text": "meal calendar and live order status",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-036",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a user-friendly, clean visual branding for a indie podcast with cover art, typography, and social banners. Need it user-friendly and easy to use.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "clean",
+        "user-friendly"
+      ]
+    },
+    "spans": [
+      {
+        "start": 35,
+        "end": 50,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 76,
+        "end": 117,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-037",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a modern, scalable responsive website for a coaching institute with course catalog and batch timings. Need it modern and easy to use.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "modern",
+        "scalable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 49,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 80,
+        "end": 112,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-038",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a ASAP, modern web storefront for a handloom saree store with UPI checkout and size filters. Need it ASAP and easy to use.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "modern"
+      ]
+    },
+    "spans": [
+      {
+        "start": 27,
+        "end": 41,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 74,
+        "end": 103,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-039",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a simple, modern Android app for a habit tracker with daily streaks and push reminders. Need it simple and easy to use.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "modern",
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 29,
+        "end": 40,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 66,
+        "end": 98,
+        "text": "daily streaks and push reminders",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-vague-040",
+    "slice": "vague",
+    "language": "en",
+    "request": "Looking for a scalable, ASAP brand identity for a coffee roastery with logo, packaging labels, and brand guide. Need it scalable and easy to use.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "scalable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 29,
+        "end": 43,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 71,
+        "end": 110,
+        "text": "logo, packaging labels, and brand guide",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-041",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a web portal for our law firm with practice areas and consultation booking. Budget ₹60,000, delivery before Diwali. Strictly skip multi-language support.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "skip multi-language support"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 41,
+        "end": 80,
+        "text": "practice areas and consultation booking",
+        "label": "feature"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 107,
+        "end": 120,
+        "text": "before Diwali",
+        "label": "deadline"
+      },
+      {
+        "start": 131,
+        "end": 158,
+        "text": "skip multi-language support",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-042",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a online store for our sneaker boutique with product variants and wishlist. Budget ₹25,000, delivery before Diwali. Strictly no dark mode needed.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 80,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 107,
+        "end": 120,
+        "text": "before Diwali",
+        "label": "deadline"
+      },
+      {
+        "start": 131,
+        "end": 150,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-043",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a iOS and Android mobile app for our gym membership with QR check-in and workout logs. Budget ₹60,000, delivery in 3 weeks. Strictly skip multi-language support.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "skip multi-language support"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 34,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 63,
+        "end": 91,
+        "text": "QR check-in and workout logs",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 107,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 139,
+        "end": 166,
+        "text": "skip multi-language support",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-044",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a visual branding for our indie podcast with cover art, typography, and social banners. Budget $800, delivery in 6 weeks. Strictly skip multi-language support.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "skip multi-language support"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 92,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 137,
+        "end": 164,
+        "text": "skip multi-language support",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-045",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a web portal for our dental clinic with appointment booking and doctor profiles. Budget ₹60,000, delivery in 3 weeks. Strictly do not include user login.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "do not include user login"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 46,
+        "end": 85,
+        "text": "appointment booking and doctor profiles",
+        "label": "feature"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 112,
+        "end": 122,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 133,
+        "end": 158,
+        "text": "do not include user login",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-046",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a e-commerce website for our sneaker boutique with product variants and wishlist. Budget $1,500, delivery within 15 days. Strictly skip multi-language support.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "skip multi-language support"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 26,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      },
+      {
+        "start": 95,
+        "end": 101,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 112,
+        "end": 126,
+        "text": "within 15 days",
+        "label": "deadline"
+      },
+      {
+        "start": 137,
+        "end": 164,
+        "text": "skip multi-language support",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-047",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a Flutter app for our local electrician booking with slot booking and technician ratings. Budget under ₹50k, delivery in 3 weeks. Strictly no subscription billing.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no subscription billing"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 94,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 145,
+        "end": 168,
+        "text": "no subscription billing",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-048",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a brand identity for our coffee roastery with logo, packaging labels, and brand guide. Budget ₹60,000, delivery by next month. Strictly no admin mobile app.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no admin mobile app"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 91,
+        "text": "logo, packaging labels, and brand guide",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 107,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 118,
+        "end": 131,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 142,
+        "end": 161,
+        "text": "no admin mobile app",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-049",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a responsive website for our yoga studio with class schedule and trainer bios. Budget ₹25,000, delivery in 3 weeks. Strictly no crypto payments.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "no crypto payments"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 26,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 83,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 131,
+        "end": 149,
+        "text": "no crypto payments",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-050",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a e-commerce website for our handmade jewelry brand with lookbook gallery and Razorpay. Budget ₹1.2 lakh, delivery by next month. Strictly no third-party ads.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no third-party ads"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 26,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 63,
+        "end": 92,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 110,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 121,
+        "end": 134,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 145,
+        "end": 163,
+        "text": "no third-party ads",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-051",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a iOS and Android mobile app for our gym membership with QR check-in and workout logs. Budget $1,500, delivery by next month. Strictly no subscription billing.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no subscription billing"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 34,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 63,
+        "end": 91,
+        "text": "QR check-in and workout logs",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 117,
+        "end": 130,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 141,
+        "end": 164,
+        "text": "no subscription billing",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-052",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a Figma design system for our fintech startup with UI kit, color palette, and pitch deck. Budget under ₹50k, delivery by next month. Strictly no crypto payments.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no crypto payments"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 27,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 94,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 124,
+        "end": 137,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 148,
+        "end": 166,
+        "text": "no crypto payments",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-053",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a mobile-friendly site for our law firm with practice areas and consultation booking. Budget under ₹50k, delivery in 6 weeks. Strictly do not include user login.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "do not include user login"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 28,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 90,
+        "text": "practice areas and consultation booking",
+        "label": "feature"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 141,
+        "end": 166,
+        "text": "do not include user login",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-054",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a web storefront for our handloom saree store with UPI checkout and size filters. Budget under ₹50k, delivery in 3 weeks. Strictly no dark mode needed.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 137,
+        "end": 156,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-055",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a Flutter app for our gym membership with QR check-in and workout logs. Budget under ₹50k, delivery by next month. Strictly no dark mode needed.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 48,
+        "end": 76,
+        "text": "QR check-in and workout logs",
+        "label": "feature"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 106,
+        "end": 119,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 130,
+        "end": 149,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-056",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a visual branding for our skincare brand with minimal logo and Instagram templates. Budget under ₹50k, delivery in 3 weeks. Strictly no subscription billing.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no subscription billing"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 88,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 139,
+        "end": 162,
+        "text": "no subscription billing",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-057",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a responsive website for our law firm with practice areas and consultation booking. Budget ₹25,000, delivery within 15 days. Strictly skip multi-language support.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "skip multi-language support"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 26,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 49,
+        "end": 88,
+        "text": "practice areas and consultation booking",
+        "label": "feature"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 115,
+        "end": 129,
+        "text": "within 15 days",
+        "label": "deadline"
+      },
+      {
+        "start": 140,
+        "end": 167,
+        "text": "skip multi-language support",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-058",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a web storefront for our handloom saree store with UPI checkout and size filters. Budget ₹60,000, delivery in 6 weeks. Strictly no blog section.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no blog section"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      },
+      {
+        "start": 95,
+        "end": 102,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 134,
+        "end": 149,
+        "text": "no blog section",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-059",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a iOS and Android mobile app for our campus notes sharing with PDF uploads and subject search. Budget ₹60,000, delivery in 3 weeks. Strictly no dark mode needed.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 34,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 69,
+        "end": 99,
+        "text": "PDF uploads and subject search",
+        "label": "feature"
+      },
+      {
+        "start": 108,
+        "end": 115,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 147,
+        "end": 166,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-exclusions-060",
+    "slice": "exclusions",
+    "language": "en",
+    "request": "Build a brand identity for our indie podcast with cover art, typography, and social banners. Budget $1,500, delivery within 15 days. Strictly no blog section.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no blog section"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 50,
+        "end": 91,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 117,
+        "end": 131,
+        "text": "within 15 days",
+        "label": "deadline"
+      },
+      {
+        "start": 142,
+        "end": 157,
+        "text": "no blog section",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-061",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Next.js website for travel agency featuring tour packages and itinerary inquiry. Budget is $1,500. Also maybe customer reviews if budget allows.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 89,
+        "text": "tour packages and itinerary inquiry",
+        "label": "feature"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 114,
+        "end": 153,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-062",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a e-commerce website for organic spice shop featuring cart, coupons, and order tracking. Budget is ₹1.2 lakh. Also maybe customer reviews if budget allows.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 62,
+        "end": 95,
+        "text": "cart, coupons, and order tracking",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 162,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-063",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Flutter app for campus notes sharing featuring PDF uploads and subject search. Budget is ₹1.2 lakh. Also possibly WhatsApp notifications later.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "possibly WhatsApp notifications later"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 87,
+        "text": "PDF uploads and subject search",
+        "label": "feature"
+      },
+      {
+        "start": 99,
+        "end": 108,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 115,
+        "end": 152,
+        "text": "possibly WhatsApp notifications later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-064",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a visual branding for indie podcast featuring cover art, typography, and social banners. Budget is ₹1.2 lakh. Also maybe customer reviews if budget allows.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 95,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 162,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-065",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a web portal for catering service featuring event menus and quote request. Budget is $1,500. Also maybe a loyalty points system.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [
+        "maybe a loyalty points system"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 81,
+        "text": "event menus and quote request",
+        "label": "feature"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 106,
+        "end": 135,
+        "text": "maybe a loyalty points system",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-066",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Shopify store for organic spice shop featuring cart, coupons, and order tracking. Budget is ₹40,000. Also possibly WhatsApp notifications later.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "possibly WhatsApp notifications later"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 90,
+        "text": "cart, coupons, and order tracking",
+        "label": "feature"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 116,
+        "end": 153,
+        "text": "possibly WhatsApp notifications later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-067",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Android app for local electrician booking featuring slot booking and technician ratings. Budget is ₹1.2 lakh. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 62,
+        "end": 97,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 109,
+        "end": 118,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 125,
+        "end": 155,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-068",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Figma design system for indie podcast featuring cover art, typography, and social banners. Budget is ₹40,000. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 58,
+        "end": 99,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 125,
+        "end": 155,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-069",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a web portal for coaching institute featuring course catalog and batch timings. Budget is under ₹50k. Also maybe a loyalty points system.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [
+        "maybe a loyalty points system"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 86,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 115,
+        "end": 144,
+        "text": "maybe a loyalty points system",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-070",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a e-commerce website for pet supplies store featuring subscription boxes and COD. Budget is under ₹50k. Also maybe customer reviews if budget allows.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 62,
+        "end": 88,
+        "text": "subscription boxes and COD",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 117,
+        "end": 156,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-071",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a mobile app for expense splitter featuring group balances and UPI settle-up. Budget is under ₹50k. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 84,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      },
+      {
+        "start": 96,
+        "end": 106,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 113,
+        "end": 143,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-072",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Figma design system for skincare brand featuring minimal logo and Instagram templates. Budget is under ₹50k. Also could include analytics dashboard later.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [
+        "could include analytics dashboard later"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 95,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 124,
+        "end": 163,
+        "text": "could include analytics dashboard later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-073",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Next.js website for coaching institute featuring course catalog and batch timings. Budget is ₹1.2 lakh. Also might add a referral program.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [
+        "might add a referral program"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 91,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      },
+      {
+        "start": 103,
+        "end": 112,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 119,
+        "end": 147,
+        "text": "might add a referral program",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-074",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a online store for sneaker boutique featuring product variants and wishlist. Budget is ₹40,000. Also could include analytics dashboard later.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "could include analytics dashboard later"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 83,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      },
+      {
+        "start": 95,
+        "end": 102,
+        "text": "₹40,000",
+        "label": "budget"
+      },
+      {
+        "start": 109,
+        "end": 148,
+        "text": "could include analytics dashboard later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-075",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Android app for tiffin delivery service featuring meal calendar and live order status. Budget is ₹1.2 lakh. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 60,
+        "end": 95,
+        "text": "meal calendar and live order status",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 153,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-076",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Figma design system for coffee roastery featuring logo, packaging labels, and brand guide. Budget is under ₹50k. Also maybe customer reviews if budget allows.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 60,
+        "end": 99,
+        "text": "logo, packaging labels, and brand guide",
+        "label": "feature"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "text": "under ₹50k",
+        "label": "budget"
+      },
+      {
+        "start": 128,
+        "end": 167,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-077",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a mobile-friendly site for yoga studio featuring class schedule and trainer bios. Budget is ₹25,000. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 30,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 88,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      },
+      {
+        "start": 100,
+        "end": 107,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 114,
+        "end": 144,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-078",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a e-commerce website for handmade jewelry brand featuring lookbook gallery and Razorpay. Budget is ₹1.2 lakh. Also maybe a loyalty points system.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "maybe a loyalty points system"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 66,
+        "end": 95,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 123,
+        "end": 152,
+        "text": "maybe a loyalty points system",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-079",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a Flutter app for local electrician booking featuring slot booking and technician ratings. Budget is $1,500. Also optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 62,
+        "end": 97,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 122,
+        "end": 152,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-maybes-080",
+    "slice": "maybes",
+    "language": "en",
+    "request": "We want a brand identity for fintech startup featuring UI kit, color palette, and pitch deck. Budget is ₹1.2 lakh. Also possibly WhatsApp notifications later.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [
+        "possibly WhatsApp notifications later"
+      ],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 55,
+        "end": 92,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 120,
+        "end": 157,
+        "text": "possibly WhatsApp notifications later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-081",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web portal for our catering service with event menus and quote request. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 80,
+        "text": "event menus and quote request",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-082",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web storefront for our sneaker boutique with product variants and wishlist. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 55,
+        "end": 84,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-083",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a Android app for our expense splitter with group balances and UPI settle-up. Must be completely offline-first, and also sync real-time live inventory every second.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "requirement_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 52,
+        "end": 84,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-084",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a brand identity for our fintech startup with UI kit, color palette, and pitch deck. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 91,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-085",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a mobile-friendly site for our coaching institute with course catalog and batch timings. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 30,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 63,
+        "end": 95,
+        "text": "course catalog and batch timings",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-086",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a online store for our handloom saree store with UPI checkout and size filters. Must be completely offline-first, and also sync real-time live inventory every second.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "requirement_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-087",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a Flutter app for our habit tracker with daily streaks and push reminders. No user accounts at all, but users must log in to view their saved order history.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "auth_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 49,
+        "end": 81,
+        "text": "daily streaks and push reminders",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-088",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a brand identity for our skincare brand with minimal logo and Instagram templates. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 53,
+        "end": 89,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-089",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a Next.js website for our yoga studio with class schedule and trainer bios. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 51,
+        "end": 82,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-090",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web storefront for our handmade jewelry brand with lookbook gallery and Razorpay. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 61,
+        "end": 90,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-091",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a iOS and Android mobile app for our local electrician booking with slot booking and technician ratings. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 36,
+        "text": "iOS and Android mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 76,
+        "end": 111,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-092",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a logo and UI design for our fintech startup with UI kit, color palette, and pitch deck. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "logo and UI design",
+        "label": "platform"
+      },
+      {
+        "start": 58,
+        "end": 95,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-093",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web portal for our bakery with custom cakes and daily menu. No user accounts at all, but users must log in to view their saved order history.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "auth_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 41,
+        "end": 68,
+        "text": "custom cakes and daily menu",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-094",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web storefront for our electronics accessories shop with GST invoicing and bulk pricing. Must be completely offline-first, and also sync real-time live inventory every second.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "requirement_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 67,
+        "end": 97,
+        "text": "GST invoicing and bulk pricing",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-095",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a Flutter app for our gym membership with QR check-in and workout logs. No user accounts at all, but users must log in to view their saved order history.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "auth_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 50,
+        "end": 78,
+        "text": "QR check-in and workout logs",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-096",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a visual branding for our skincare brand with minimal logo and Instagram templates. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 90,
+        "text": "minimal logo and Instagram templates",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-097",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a web portal for our architecture studio with project portfolio and inquiry form. Must be completely offline-first, and also sync real-time live inventory every second.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "requirement_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "web portal",
+        "label": "platform"
+      },
+      {
+        "start": 54,
+        "end": 88,
+        "text": "project portfolio and inquiry form",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-098",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a e-commerce website for our sneaker boutique with product variants and wishlist. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 88,
+        "text": "product variants and wishlist",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-099",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a Flutter app for our habit tracker with daily streaks and push reminders. Keep it a single-page site only, with separate pages for blog, shop, forum, and careers.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "scope_contradiction"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 49,
+        "end": 81,
+        "text": "daily streaks and push reminders",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-conflicts-100",
+    "slice": "conflicts",
+    "language": "en",
+    "request": "We need a logo and UI design for our indie podcast with cover art, typography, and social banners. Need it launched in 5 days with full custom backend and 20 integrations, budget ₹15,000.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": [
+        "budget_vs_scope"
+      ],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "logo and UI design",
+        "label": "platform"
+      },
+      {
+        "start": 56,
+        "end": 97,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-101",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "dental clinic ke liye ek modern mobile-friendly site chahiye in 3 weeks tak. appointment booking and doctor profiles add karna hai, par do not include user login. Budget ₹1.2 lakh max.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "do not include user login"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "modern"
+      ]
+    },
+    "spans": [
+      {
+        "start": 32,
+        "end": 52,
+        "text": "mobile-friendly site",
+        "label": "platform"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "in 3 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 77,
+        "end": 116,
+        "text": "appointment booking and doctor profiles",
+        "label": "feature"
+      },
+      {
+        "start": 136,
+        "end": 161,
+        "text": "do not include user login",
+        "label": "exclusion"
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-102",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Ek e-commerce website banwana hai for handloom saree store — UPI checkout and size filters hona chahiye, maybe customer reviews if budget allows. no dark mode needed, aur sab simple hona chahiye.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "simple"
+      ]
+    },
+    "spans": [
+      {
+        "start": 3,
+        "end": 21,
+        "text": "e-commerce website",
+        "label": "platform"
+      },
+      {
+        "start": 61,
+        "end": 90,
+        "text": "UPI checkout and size filters",
+        "label": "feature"
+      },
+      {
+        "start": 105,
+        "end": 144,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      },
+      {
+        "start": 146,
+        "end": 165,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-103",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek mobile app chahiye local electrician booking ke liye with slot booking and technician ratings. Budget around ₹60,000 hai aur delivery by Q2 tak chahiye. no crypto payments please.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no crypto payments"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 68,
+        "end": 103,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 144,
+        "end": 149,
+        "text": "by Q2",
+        "label": "deadline"
+      },
+      {
+        "start": 163,
+        "end": 181,
+        "text": "no crypto payments",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-104",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek Figma design system chahiye fintech startup ke liye with UI kit, color palette, and pitch deck. Budget around ₹60,000 hai aur delivery in 6 weeks tak chahiye. no dark mode needed please.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 67,
+        "end": 104,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      },
+      {
+        "start": 120,
+        "end": 127,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 145,
+        "end": 155,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 169,
+        "end": 188,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-105",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "architecture studio ke liye ek user-friendly responsive website chahiye before Diwali tak. project portfolio and inquiry form add karna hai, par no crypto payments. Budget ₹1.2 lakh max.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "no crypto payments"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "user-friendly"
+      ]
+    },
+    "spans": [
+      {
+        "start": 45,
+        "end": 63,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "text": "before Diwali",
+        "label": "deadline"
+      },
+      {
+        "start": 91,
+        "end": 125,
+        "text": "project portfolio and inquiry form",
+        "label": "feature"
+      },
+      {
+        "start": 145,
+        "end": 163,
+        "text": "no crypto payments",
+        "label": "exclusion"
+      },
+      {
+        "start": 172,
+        "end": 181,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-106",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Bhai electronics accessories shop ka Shopify store banana hai, clean aur scalable look chahiye. GST invoicing and bulk pricing zaroori hai, might add a referral program.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "might add a referral program"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "clean",
+        "scalable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 96,
+        "end": 126,
+        "text": "GST invoicing and bulk pricing",
+        "label": "feature"
+      },
+      {
+        "start": 140,
+        "end": 168,
+        "text": "might add a referral program",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-107",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek Android app chahiye local electrician booking ke liye with slot booking and technician ratings. Budget around $800 hai aur delivery by next month tak chahiye. do not include user login please.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "do not include user login"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 21,
+        "text": "Android app",
+        "label": "platform"
+      },
+      {
+        "start": 69,
+        "end": 104,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 120,
+        "end": 124,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 142,
+        "end": 155,
+        "text": "by next month",
+        "label": "deadline"
+      },
+      {
+        "start": 169,
+        "end": 194,
+        "text": "do not include user login",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-108",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "fintech startup ke liye ek fast visual branding chahiye in 6 weeks tak. UI kit, color palette, and pitch deck add karna hai, par no blog section. Budget $800 max.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no blog section"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": [
+        "fast"
+      ]
+    },
+    "spans": [
+      {
+        "start": 32,
+        "end": 47,
+        "text": "visual branding",
+        "label": "platform"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 72,
+        "end": 109,
+        "text": "UI kit, color palette, and pitch deck",
+        "label": "feature"
+      },
+      {
+        "start": 129,
+        "end": 144,
+        "text": "no blog section",
+        "label": "exclusion"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "$800",
+        "label": "budget"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-109",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek Next.js website chahiye yoga studio ke liye with class schedule and trainer bios. Budget around $800 hai aur delivery by Q2 tak chahiye. no blog section please.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "no blog section"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 59,
+        "end": 90,
+        "text": "class schedule and trainer bios",
+        "label": "feature"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "by Q2",
+        "label": "deadline"
+      },
+      {
+        "start": 147,
+        "end": 162,
+        "text": "no blog section",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-110",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek Shopify store chahiye pet supplies store ke liye with subscription boxes and COD. Budget around $800 hai aur delivery within 15 days tak chahiye. no dark mode needed please.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no dark mode needed"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Shopify store",
+        "label": "platform"
+      },
+      {
+        "start": 64,
+        "end": 90,
+        "text": "subscription boxes and COD",
+        "label": "feature"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "$800",
+        "label": "budget"
+      },
+      {
+        "start": 128,
+        "end": 142,
+        "text": "within 15 days",
+        "label": "deadline"
+      },
+      {
+        "start": 156,
+        "end": 175,
+        "text": "no dark mode needed",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-111",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Bhai expense splitter ka Flutter app banana hai, ASAP aur affordable look chahiye. group balances and UPI settle-up zaroori hai, might add a referral program.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "might add a referral program"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP",
+        "affordable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 25,
+        "end": 36,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 83,
+        "end": 115,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      },
+      {
+        "start": 129,
+        "end": 157,
+        "text": "might add a referral program",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-112",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek logo and UI design chahiye indie podcast ke liye with cover art, typography, and social banners. Budget around ₹25,000 hai aur delivery before Diwali tak chahiye. no third-party ads please.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no third-party ads"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "logo and UI design",
+        "label": "platform"
+      },
+      {
+        "start": 64,
+        "end": 105,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "₹25,000",
+        "label": "budget"
+      },
+      {
+        "start": 146,
+        "end": 159,
+        "text": "before Diwali",
+        "label": "deadline"
+      },
+      {
+        "start": 173,
+        "end": 191,
+        "text": "no third-party ads",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-113",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek Next.js website chahiye architecture studio ke liye with project portfolio and inquiry form. Budget around ₹1.2 lakh hai aur delivery in 6 weeks tak chahiye. no subscription billing please.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "no subscription billing"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Next.js website",
+        "label": "platform"
+      },
+      {
+        "start": 67,
+        "end": 101,
+        "text": "project portfolio and inquiry form",
+        "label": "feature"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "text": "₹1.2 lakh",
+        "label": "budget"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "in 6 weeks",
+        "label": "deadline"
+      },
+      {
+        "start": 168,
+        "end": 191,
+        "text": "no subscription billing",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-114",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek online store chahiye pet supplies store ke liye with subscription boxes and COD. Budget around ₹60,000 hai aur delivery within 15 days tak chahiye. no subscription billing please.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [
+        "no subscription billing"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "online store",
+        "label": "platform"
+      },
+      {
+        "start": 63,
+        "end": 89,
+        "text": "subscription boxes and COD",
+        "label": "feature"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "text": "₹60,000",
+        "label": "budget"
+      },
+      {
+        "start": 130,
+        "end": 144,
+        "text": "within 15 days",
+        "label": "deadline"
+      },
+      {
+        "start": 158,
+        "end": 181,
+        "text": "no subscription billing",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-115",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Ek mobile app banwana hai for expense splitter — group balances and UPI settle-up hona chahiye, maybe customer reviews if budget allows. no third-party ads, aur sab affordable hona chahiye.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [
+        "no third-party ads"
+      ],
+      "maybes": [
+        "maybe customer reviews if budget allows"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable"
+      ]
+    },
+    "spans": [
+      {
+        "start": 3,
+        "end": 13,
+        "text": "mobile app",
+        "label": "platform"
+      },
+      {
+        "start": 49,
+        "end": 81,
+        "text": "group balances and UPI settle-up",
+        "label": "feature"
+      },
+      {
+        "start": 96,
+        "end": 135,
+        "text": "maybe customer reviews if budget allows",
+        "label": "tentative_feature"
+      },
+      {
+        "start": 137,
+        "end": 155,
+        "text": "no third-party ads",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-116",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Ek brand identity banwana hai for indie podcast — cover art, typography, and social banners hona chahiye, could include analytics dashboard later. no admin mobile app, aur sab ASAP hona chahiye.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no admin mobile app"
+      ],
+      "maybes": [
+        "could include analytics dashboard later"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP"
+      ]
+    },
+    "spans": [
+      {
+        "start": 3,
+        "end": 17,
+        "text": "brand identity",
+        "label": "platform"
+      },
+      {
+        "start": 50,
+        "end": 91,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 106,
+        "end": 145,
+        "text": "could include analytics dashboard later",
+        "label": "tentative_feature"
+      },
+      {
+        "start": 147,
+        "end": 166,
+        "text": "no admin mobile app",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-117",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Humein ek responsive website chahiye dental clinic ke liye with appointment booking and doctor profiles. Budget around $1,500 hai aur delivery by Q2 tak chahiye. do not include user login please.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [
+        "do not include user login"
+      ],
+      "maybes": [],
+      "conflicts": [],
+      "vagueTerms": []
+    },
+    "spans": [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "responsive website",
+        "label": "platform"
+      },
+      {
+        "start": 64,
+        "end": 103,
+        "text": "appointment booking and doctor profiles",
+        "label": "feature"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "$1,500",
+        "label": "budget"
+      },
+      {
+        "start": 143,
+        "end": 148,
+        "text": "by Q2",
+        "label": "deadline"
+      },
+      {
+        "start": 162,
+        "end": 187,
+        "text": "do not include user login",
+        "label": "exclusion"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-118",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Bhai handmade jewelry brand ka web storefront banana hai, clean aur affordable look chahiye. lookbook gallery and Razorpay zaroori hai, could include analytics dashboard later.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [
+        "could include analytics dashboard later"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "clean"
+      ]
+    },
+    "spans": [
+      {
+        "start": 31,
+        "end": 45,
+        "text": "web storefront",
+        "label": "platform"
+      },
+      {
+        "start": 93,
+        "end": 122,
+        "text": "lookbook gallery and Razorpay",
+        "label": "feature"
+      },
+      {
+        "start": 136,
+        "end": 175,
+        "text": "could include analytics dashboard later",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-119",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Bhai local electrician booking ka Flutter app banana hai, fast aur affordable look chahiye. slot booking and technician ratings zaroori hai, optional AI chatbot in phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [
+        "optional AI chatbot in phase 2"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "affordable",
+        "fast"
+      ]
+    },
+    "spans": [
+      {
+        "start": 34,
+        "end": 45,
+        "text": "Flutter app",
+        "label": "platform"
+      },
+      {
+        "start": 92,
+        "end": 127,
+        "text": "slot booking and technician ratings",
+        "label": "feature"
+      },
+      {
+        "start": 141,
+        "end": 171,
+        "text": "optional AI chatbot in phase 2",
+        "label": "tentative_feature"
+      }
+    ]
+  },
+  {
+    "id": "train-hinglish-120",
+    "slice": "hinglish",
+    "language": "hinglish",
+    "request": "Ek Figma design system banwana hai for indie podcast — cover art, typography, and social banners hona chahiye, might add a referral program. no blog section, aur sab ASAP hona chahiye.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [
+        "no blog section"
+      ],
+      "maybes": [
+        "might add a referral program"
+      ],
+      "conflicts": [],
+      "vagueTerms": [
+        "ASAP"
+      ]
+    },
+    "spans": [
+      {
+        "start": 3,
+        "end": 22,
+        "text": "Figma design system",
+        "label": "platform"
+      },
+      {
+        "start": 55,
+        "end": 96,
+        "text": "cover art, typography, and social banners",
+        "label": "feature"
+      },
+      {
+        "start": 111,
+        "end": 139,
+        "text": "might add a referral program",
+        "label": "tentative_feature"
+      },
+      {
+        "start": 141,
+        "end": 156,
+        "text": "no blog section",
+        "label": "exclusion"
+      }
+    ]
+  }
+]

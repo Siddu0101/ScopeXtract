@@ -1,0 +1,322 @@
+[
+  {
+    "id": "test-clear-01",
+    "request": "We need a 6-page interior design website (Home, Projects, About, Process, Press, Contact) hosted on Vercel. We already own the domain. Budget is Rs. 65,000.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-clear-02",
+    "request": "Build an e-commerce store for organic honey with 12 products, Razorpay checkout, and Delhivery shipping integration. Launch by 20 March 2027.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-clear-03",
+    "request": "Looking for a cross-platform mobile app (Android and iOS) for a yoga studio with class schedule, booking, and attendance tracking. Budget Rs. 1,20,000.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-clear-04",
+    "request": "Need a brand identity kit for a specialty coffee roaster: logo, typography, color palette, and coffee bag packaging. Deliverables in SVG and PDF within 3 weeks.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-vague-01",
+    "request": "Make us a killer website for our startup that feels futuristic and converts well. Need it pretty fast.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-vague-02",
+    "request": "We want an online shop that looks like Apple but feels friendly. Reasonable budget, launch soon.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-vague-03",
+    "request": "Need a super clean app for our community. Nothing too complicated, just smooth and fast.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-vague-04",
+    "request": "Refresh our brand look so it feels more trustworthy and modern for young customers.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-missing-01",
+    "request": "We need a website for our dental clinic.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-missing-02",
+    "request": "Looking to launch a mobile app for delivery.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-missing-03",
+    "request": "Can you design a logo and packaging?",
+    "expected": {
+      "projectType": "design",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-missing-04",
+    "request": "Need an e-commerce site for handmade jewelry.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-excl-01",
+    "request": "Build a cloud kitchen website in Hyderabad with our menu, chef story, and a WhatsApp order button. Do not include an online payment gateway or user accounts.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["online payment gateway", "user accounts"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-excl-02",
+    "request": "Need a shoe e-commerce store with size filters and UPI checkout. No cash on delivery and skip the wishlist feature.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["cash on delivery", "wishlist feature"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-excl-03",
+    "request": "Create an iOS app for a podcast network with audio streaming and playlists. Don't add social comments or offline downloads in v1.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": ["social comments", "offline downloads"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-excl-04",
+    "request": "We need a restaurant branding package with logo and menu layout. No website design and no signage mockups.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": ["website design", "signage mockups"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-maybe-01",
+    "request": "Build a real estate website with property listings and a contact form. Maybe add a mortgage calculator later if budget allows.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": ["mortgage calculator"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-maybe-02",
+    "request": "Need a fitness trainer app with workout plans and daily check-ins. Optionally include wearable sync and a diet tracker in Phase 2.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": ["wearable sync", "diet tracker"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-maybe-03",
+    "request": "Online store for stationery with cart and Razorpay. Possibly add gift wrapping options or wholesale pricing later.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": ["gift wrapping options", "wholesale pricing"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-maybe-04",
+    "request": "Need a clean event website for a 1-day conference with speaker lineup and schedule. Could add a sponsor logos page depending on time.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": ["sponsor logos page"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-conflict-01",
+    "request": "We need a coding bootcamp portal with live video classes and Razorpay fee payments. Actually, skip the fee payments and don't build live video classes—we'll use Zoom links.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["fee payments", "live video classes"],
+      "maybes": [],
+      "conflicts": ["payments", "features"]
+    }
+  },
+  {
+    "id": "test-conflict-02",
+    "request": "Build a bookstore website with customer login and user reviews. On second thought, no login and skip reviews for the initial launch.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["login", "reviews"],
+      "maybes": [],
+      "conflicts": ["accounts", "features"]
+    }
+  },
+  {
+    "id": "test-conflict-03",
+    "request": "Need an online bakery store with same-day delivery tracking and live chat. Actually, remove live chat—we only want WhatsApp contact.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["live chat"],
+      "maybes": [],
+      "conflicts": ["features"]
+    }
+  },
+  {
+    "id": "test-conflict-04",
+    "request": "Create a clinic app with appointment booking and Stripe payments. Wait, don't include payments right now; patients will pay at the desk.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": ["payments"],
+      "maybes": [],
+      "conflicts": ["payments"]
+    }
+  },
+  {
+    "id": "test-mixed-01",
+    "request": "We need a corporate website for a solar company with 5 pages and a quote request form. No blog. Maybe add a savings calculator in Phase 2.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["blog"],
+      "maybes": ["savings calculator"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-mixed-02",
+    "request": "Build a pet supplies store with subscriptions and UPI payments. Do not include international shipping. Optionally add a vet Q&A section later.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["international shipping"],
+      "maybes": ["vet Q&A section"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-hinglish-01",
+    "request": "Bhai ek sneaker reseller ka online store banana hai with size selector aur UPI checkout. Cash on delivery bilkul nahi chahiye.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["Cash on delivery"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-hinglish-02",
+    "request": "Humare gym ke liye ek website chahiye with membership plans aur trainer details. Online payment nahi chahiye abhi. Reviews section shayad baad mein add karein.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["Online payment"],
+      "maybes": ["Reviews section"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-hinglish-03",
+    "request": "Ek simple tiffin service ka mobile app banana hai. Daily menu aur order button chahiye. Tracking feature bilkul nahi chahiye.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": ["Tracking feature"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-hinglish-04",
+    "request": "Mujhe ek modern website chahiye apni travel agency ke liye, jaldi launch karni hai aur budget flexible hai.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "test-hinglish-05",
+    "request": "Boutique ke liye online store aur WhatsApp ordering chahiye. Actually payment gateway abhi skip kar do, sirf WhatsApp order rakho.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["payment gateway"],
+      "maybes": [],
+      "conflicts": ["payments"]
+    }
+  },
+  {
+    "id": "test-hinglish-06",
+    "request": "Cafe ke liye logo aur menu card design chahiye, classy aur royal look mein. Instagram posts nahi chahiye abhi. Packaging shayad baad mein banwayenge.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": ["Instagram posts"],
+      "maybes": ["Packaging"],
+      "conflicts": []
+    }
+  }
+]

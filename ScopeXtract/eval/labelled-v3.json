@@ -1,0 +1,82 @@
+﻿[
+  {
+    "id": "stance-excl-01",
+    "request": "We need a 5-page bakery website with a menu and gallery. Do not include online ordering or a shopping cart.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["online ordering", "shopping cart"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "stance-excl-02",
+    "request": "Build an Android app for our gym with class booking and attendance tracking. No payment gateway for now, and skip push notifications.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": ["payment gateway", "push notifications"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "stance-maybe-01",
+    "request": "Need an online store for handmade candles with UPI payments and shipping across India. Maybe add a blog or customer reviews in Phase 2.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": ["blog", "customer reviews"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "stance-maybe-02",
+    "request": "We want a landing page for our dental clinic with an appointment form and Google Map. Optionally include a WhatsApp chat widget if it fits the budget.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": ["WhatsApp chat widget"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "stance-conflict-01",
+    "request": "We need a restaurant website with online ordering and UPI checkout. Actually, no online ordering please—just show the menu and phone number.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["online ordering"],
+      "maybes": [],
+      "conflicts": ["features"]
+    }
+  },
+  {
+    "id": "stance-conflict-02",
+    "request": "Build a mobile app for our tuition centre with student login and fee payments. On second thought, skip payments and don't add login for the first release.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": ["payments", "login"],
+      "maybes": [],
+      "conflicts": ["payments", "accounts"]
+    }
+  },
+  {
+    "id": "stance-mixed-01",
+    "request": "Need a branding kit: logo and menu card design in warm gold and dark green. No social media templates. Maybe add a brochure later.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": ["social media templates"],
+      "maybes": ["brochure"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "stance-hinglish-01",
+    "request": "Humein ek boutique ka online store chahiye with Razorpay payments. COD bilkul nahi chahiye. Reviews section shayad baad mein add karein.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": ["COD"],
+      "maybes": ["Reviews section"],
+      "conflicts": []
+    }
+  }
+]

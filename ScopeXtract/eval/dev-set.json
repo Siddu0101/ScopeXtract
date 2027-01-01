@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dev-clear-01",
+    "request": "We need a 4-page accounting firm website with Home, Services, Team, and Contact pages, plus a downloadable PDF brochure.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-vague-01",
+    "request": "Need a modern, sleek website for our consulting business ASAP. Should look premium and attract good clients.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-missing-01",
+    "request": "Build an online store for my clothing brand.",
+    "expected": {
+      "projectType": "store",
+      "exclusions": [],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-excl-01",
+    "request": "Create a portfolio website for a photographer with high-res galleries and an inquiry form. No blog and do not include a pricing page.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["blog", "pricing page"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-maybe-01",
+    "request": "We want an Android app for daily habit tracking with reminders. Maybe add a dark mode toggle or cloud sync if budget allows.",
+    "expected": {
+      "projectType": "app",
+      "exclusions": [],
+      "maybes": ["dark mode toggle", "cloud sync"],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-conflict-01",
+    "request": "Need a salon website with online booking and Razorpay payments. Actually, skip online booking and don't add payments—just list services and phone number.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["online booking", "payments"],
+      "maybes": [],
+      "conflicts": ["features", "payments"]
+    }
+  },
+  {
+    "id": "dev-design-01",
+    "request": "Design a logo and business card for a law firm in navy and gold. No social media banners please.",
+    "expected": {
+      "projectType": "design",
+      "exclusions": ["social media banners"],
+      "maybes": [],
+      "conflicts": []
+    }
+  },
+  {
+    "id": "dev-hinglish-01",
+    "request": "Ek simple coaching class ki website chahiye with batch timings aur contact form. Online fee payment bilkul nahi chahiye.",
+    "expected": {
+      "projectType": "website",
+      "exclusions": ["Online fee payment"],
+      "maybes": [],
+      "conflicts": []
+    }
+  }
+]

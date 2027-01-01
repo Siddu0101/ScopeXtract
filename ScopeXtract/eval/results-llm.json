@@ -1,0 +1,667 @@
+{
+  "ranAt": "2027-01-01T05:38:08.565Z",
+  "mode": "ai",
+  "summary": {
+    "primaryModel": "openai/gpt-oss-120b",
+    "totalCases": 32,
+    "primaryCount": 32,
+    "fallbackCount": 0,
+    "projectTypeAccuracy": 0.9688,
+    "exclusions": {
+      "precision": 1,
+      "recall": 1,
+      "tp": 21,
+      "fp": 0,
+      "fn": 0
+    },
+    "maybes": {
+      "precision": 1,
+      "recall": 1,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0
+    },
+    "conflicts": {
+      "precision": 0.1765,
+      "recall": 0.4286,
+      "tp": 3,
+      "fp": 14,
+      "fn": 4
+    },
+    "quoteAccuracy": 1
+  },
+  "perRequest": [
+    {
+      "id": "test-clear-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-clear-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-vague-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "design",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-missing-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [
+        "online payment gateway",
+        "user accounts"
+      ],
+      "exclusionsGot": [
+        "Do not include an online payment gateway",
+        "or user accounts"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-excl-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [
+        "cash on delivery",
+        "wishlist feature"
+      ],
+      "exclusionsGot": [
+        "No cash on delivery",
+        "skip the wishlist feature"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features",
+        "payments"
+      ]
+    },
+    {
+      "id": "test-excl-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [
+        "social comments",
+        "offline downloads"
+      ],
+      "exclusionsGot": [
+        "Don't add social comments",
+        "or offline downloads in v1"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-excl-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "exclusionsExpected": [
+        "website design",
+        "signage mockups"
+      ],
+      "exclusionsGot": [
+        "No website design",
+        "no signage mockups"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "deliverable"
+      ]
+    },
+    {
+      "id": "test-maybe-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "mortgage calculator"
+      ],
+      "maybesGot": [
+        "mortgage calculator later if budget allows"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-maybe-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "wearable sync",
+        "diet tracker"
+      ],
+      "maybesGot": [
+        "wearable sync",
+        "diet tracker"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-maybe-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "gift wrapping options",
+        "wholesale pricing"
+      ],
+      "maybesGot": [
+        "gift wrapping options",
+        "wholesale pricing later"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-maybe-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [
+        "sponsor logos page"
+      ],
+      "maybesGot": [
+        "Could add a sponsor logos page depending on time"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-conflict-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [
+        "fee payments",
+        "live video classes"
+      ],
+      "exclusionsGot": [
+        "skip the fee payments",
+        "don't build live video classes"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments",
+        "features"
+      ],
+      "conflictsGot": [
+        "payments"
+      ]
+    },
+    {
+      "id": "test-conflict-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [
+        "login",
+        "reviews"
+      ],
+      "exclusionsGot": [
+        "no login",
+        "skip reviews"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "accounts",
+        "features"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-conflict-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [
+        "live chat"
+      ],
+      "exclusionsGot": [
+        "remove live chat"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "features"
+      ],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-conflict-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [
+        "payments"
+      ],
+      "exclusionsGot": [
+        "don't include payments right now"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments"
+      ],
+      "conflictsGot": [
+        "payments"
+      ]
+    },
+    {
+      "id": "test-mixed-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [
+        "blog"
+      ],
+      "exclusionsGot": [
+        "No blog"
+      ],
+      "maybesExpected": [
+        "savings calculator"
+      ],
+      "maybesGot": [
+        "Maybe add a savings calculator in Phase 2"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features",
+        "features"
+      ]
+    },
+    {
+      "id": "test-mixed-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [
+        "international shipping"
+      ],
+      "exclusionsGot": [
+        "international shipping"
+      ],
+      "maybesExpected": [
+        "vet Q&A section"
+      ],
+      "maybesGot": [
+        "vet Q&A section"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-hinglish-01",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [
+        "Cash on delivery"
+      ],
+      "exclusionsGot": [
+        "Cash on delivery bilkul nahi chahiye"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "payments"
+      ]
+    },
+    {
+      "id": "test-hinglish-02",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [
+        "Online payment"
+      ],
+      "exclusionsGot": [
+        "Online payment nahi chahiye abhi"
+      ],
+      "maybesExpected": [
+        "Reviews section"
+      ],
+      "maybesGot": [
+        "Reviews section shayad baad mein add karein"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-hinglish-03",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "app",
+      "projectTypeGot": "app",
+      "exclusionsExpected": [
+        "Tracking feature"
+      ],
+      "exclusionsGot": [
+        "Tracking feature bilkul nahi chahiye"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "features"
+      ]
+    },
+    {
+      "id": "test-hinglish-04",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "website",
+      "projectTypeGot": "website",
+      "exclusionsExpected": [],
+      "exclusionsGot": [],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-05",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "store",
+      "projectTypeGot": "store",
+      "exclusionsExpected": [
+        "payment gateway"
+      ],
+      "exclusionsGot": [
+        "payment gateway abhi skip kar do"
+      ],
+      "maybesExpected": [],
+      "maybesGot": [],
+      "conflictsExpected": [
+        "payments"
+      ],
+      "conflictsGot": []
+    },
+    {
+      "id": "test-hinglish-06",
+      "modelUsed": "openai/gpt-oss-120b",
+      "isPrimary": true,
+      "mode": "ai",
+      "notice": null,
+      "projectTypeExpected": "design",
+      "projectTypeGot": "design",
+      "exclusionsExpected": [
+        "Instagram posts"
+      ],
+      "exclusionsGot": [
+        "Instagram posts nahi chahiye abhi"
+      ],
+      "maybesExpected": [
+        "Packaging"
+      ],
+      "maybesGot": [
+        "Packaging shayad baad mein banwayenge"
+      ],
+      "conflictsExpected": [],
+      "conflictsGot": [
+        "deliverable"
+      ]
+    }
+  ]
+}
